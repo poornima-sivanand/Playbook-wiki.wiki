@@ -1,0 +1,1 @@
+This is an example playbook which would introduce why playbooks are needed and how they will help adopt common practices and strategies across Ministries.
